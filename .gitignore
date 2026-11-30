@@ -1,0 +1,12 @@
+# Pengaturan lokal Visual Studio
+/.vs/
+*.user
+*.suo
+
+# Hasil build dan cache NuGet
+/Bandicam/bin/
+/Bandicam/obj/
+
+# Paket installer siap distribusi
+/installer/dist/
+/installer/installer.zip
